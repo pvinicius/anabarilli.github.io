@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ana Luiza Barilli Nogueira — Publicitária & Criativa. Criação, branding e comunicação para marcas que querem se destacar." />
+  <title>Ana Luiza Barilli Nogueira | Publicitária & Criativa</title>
+
+  <!-- Google Fonts: Syne (títulos) + Outfit (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER / NAVBAR FIXA
+       Substitua o texto do logo se quiser um nome abreviado.
+       ============================================================ -->
+  <header class="header" id="topo">
+    <div class="header__inner">
+      <a href="#inicio" class="logo" aria-label="Ir para o início">
+        Ana Luiza <span>Barilli</span>
+      </a>
+
+      <!-- Checkbox hack: menu mobile sem JavaScript -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-burger" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#portfolio" class="nav__link">Portfólio</a></li>
+          <li><a href="#contato" class="nav__link nav__link--cta">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO — tela cheia
+         Edite: título, subtítulo, frase de posicionamento e CTA.
+         ============================================================ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Criação em agência</p>
+        <h1 class="hero__title">Ana Luiza<br />Barilli Nogueira</h1>
+        <p class="hero__subtitle">Publicitária &amp; Criativa</p>
+        <p class="hero__pitch">
+          Ideias que conectam marcas a pessoas — com estratégia, estética e alma.
+        </p>
+        <a href="#contato" class="btn btn--primary">Vamos conversar</a>
+      </div>
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para Sobre mim">
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SOBRE MIM
+         Substitua: foto (src da imagem), mini-bio e lista de skills.
+         ============================================================ -->
+    <section class="section about" id="sobre">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__label">Quem sou</p>
+          <h2 class="section__title">Sobre mim</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__photo">
+            <div class="about__photo-frame">
+              <img
+                src="imagens/foto-perfil.png"
+                alt="Ana Luiza Barilli Nogueira"
+                width="560"
+                height="700"
+              />
+            </div>
+          </div>
+
+          <div class="about__content">
+            <p class="about__bio">
+              Sou publicitária apaixonada por transformar briefing em narrativa.
+              Atuo em agência com foco em criação: conceitos que vendem, campanhas
+              que ficam na cabeça e marcas que ganham presença de verdade.
+            </p>
+            <p class="about__bio">
+              Do insight ao layout, do copy ao mídia — meu trabalho une estratégia
+              e sensibilidade estética para entregar comunicação com intenção.
+            </p>
+
+            <h3 class="about__skills-title">Skills</h3>
+            <ul class="skills">
+              <li class="skills__item">Copywriting</li>
+              <li class="skills__item">Branding</li>
+              <li class="skills__item">Mídia paga</li>
+              <li class="skills__item">Social media</li>
+              <li class="skills__item">Direção de arte</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVIÇOS — 4 cards
+         Edite títulos, descrições e ícones SVG conforme necessário.
+         ============================================================ -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__label">O que eu faço</p>
+          <h2 class="section__title">Serviços</h2>
+          <p class="section__lead">
+            Soluções criativas para marcas que querem se comunicar com clareza e impacto.
+          </p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 28L20 8l12 20H8z" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="20" cy="22" r="3" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Criação &amp; Conceito</h3>
+            <p class="service-card__desc">
+              Ideias centrais, campanhas e peças que traduzem o posicionamento da marca em linguagem visual e verbal.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="10" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.5" />
+                <path d="M6 16h28M14 10v-3M26 10v-3" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Branding</h3>
+            <p class="service-card__desc">
+              Identidade verbal e visual, tom de voz e consistência de marca em todos os pontos de contato.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 28V12h10v16H8zM22 28V18h10v10H22z" stroke="currentColor" stroke-width="1.5" />
+                <path d="M8 32h24" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Social Media</h3>
+            <p class="service-card__desc">
+              Conteúdo estratégico para redes: calendário editorial, criativos e narrativas que engajam de verdade.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" />
+                <path d="M20 12v8l5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="service-card__title">Mídia Paga</h3>
+            <p class="service-card__desc">
+              Planejamento e criativos para ads: mensagens certeiras que convertem investimento em resultado.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PORTFÓLIO
+         Substitua imagens (src), títulos, categorias e links dos projetos.
+         ============================================================ -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__label">Trabalhos selecionados</p>
+          <h2 class="section__title">Portfólio</h2>
+          <p class="section__lead">
+            Uma amostra de campanhas, identidades e conteúdos desenvolvidos em agência.
+          </p>
+        </header>
+
+        <div class="portfolio__grid">
+          <!-- Projeto 1 — troque imagem, título, tag e href -->
+          <a href="#" class="project-card" aria-label="Ver projeto Campanha Verão">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=80"
+                alt="Campanha Verão — substitua pela arte do projeto"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Campanha</span>
+              <h3 class="project-card__title">Campanha Verão</h3>
+            </div>
+          </a>
+
+          <!-- Projeto 2 -->
+          <a href="#" class="project-card" aria-label="Ver projeto Rebrand Café Local">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900&q=80"
+                alt="Rebrand Café Local — substitua pela arte do projeto"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Branding</span>
+              <h3 class="project-card__title">Rebrand Café Local</h3>
+            </div>
+          </a>
+
+          <!-- Projeto 3 -->
+          <a href="#" class="project-card project-card--wide" aria-label="Ver projeto Série Social Launch">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=1200&q=80"
+                alt="Série Social Launch — substitua pela arte do projeto"
+                width="900"
+                height="450"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Social Media</span>
+              <h3 class="project-card__title">Série Social Launch</h3>
+            </div>
+          </a>
+
+          <!-- Projeto 4 -->
+          <a href="#" class="project-card" aria-label="Ver projeto Ads Performance">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80"
+                alt="Ads Performance — substitua pela arte do projeto"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Mídia Paga</span>
+              <h3 class="project-card__title">Ads Performance</h3>
+            </div>
+          </a>
+
+          <!-- Projeto 5 -->
+          <a href="#" class="project-card" aria-label="Ver projeto Direção de Arte Editorial">
+            <div class="project-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=900&q=80"
+                alt="Direção de Arte Editorial — substitua pela arte do projeto"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-card__overlay">
+              <span class="project-card__tag">Direção de Arte</span>
+              <h3 class="project-card__title">Editorial Visual</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DEPOIMENTOS (opcional)
+         Substitua citações, nomes e cargos.
+         ============================================================ -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__label">Feedback</p>
+          <h2 class="section__title">Depoimentos</h2>
+        </header>
+
+        <div class="testimonials__grid">
+          <blockquote class="quote">
+            <p class="quote__text">
+              “A Ana entrega criação com estratégia. Cada peça tem intenção — e o resultado aparece no engajamento e na clareza da marca.”
+            </p>
+            <footer class="quote__footer">
+              <cite class="quote__author">Mariana Costa</cite>
+              <span class="quote__role">Diretora de Contas</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote">
+            <p class="quote__text">
+              “Rápida, criativa e precisa no briefing. Transformou um lançamento complexo em uma narrativa simples e memorável.”
+            </p>
+            <footer class="quote__footer">
+              <cite class="quote__author">Rafael Mendes</cite>
+              <span class="quote__role">Cliente · Varejo</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote">
+            <p class="quote__text">
+              “Excelente senso estético e de copy. Facilita o fluxo entre atendimento, mídia e produção — um talento de agência.”
+            </p>
+            <footer class="quote__footer">
+              <cite class="quote__author">Juliana Prado</cite>
+              <span class="quote__role">Head de Criação</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTATO
+         Substitua: action do formulário (Formspree, etc.), e-mail,
+         Instagram, Behance e mantenha o LinkedIn atualizado.
+         ============================================================ -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__label">Fale comigo</p>
+          <h2 class="section__title">Contato</h2>
+          <p class="section__lead">
+            Tem um projeto, vaga ou ideia? Envie uma mensagem — respondo em breve.
+          </p>
+        </header>
+
+        <div class="contact__grid">
+          <!--
+            FORMULÁRIO:
+            Para funcionar de verdade, use um serviço como Formspree:
+            action="https://formspree.io/f/SEU_ID" method="POST"
+            Ou conecte a um backend próprio.
+          -->
+          <form class="contact-form" action="#" method="post">
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte um pouco sobre o projeto ou oportunidade…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Enviar mensagem</button>
+          </form>
+
+          <aside class="contact__aside">
+            <p class="contact__aside-text">
+              Prefere redes sociais? Me encontre por aqui:
+            </p>
+            <ul class="social-list">
+              <!-- LinkedIn (já configurado) -->
+              <li>
+                <a href="https://www.linkedin.com/in/analuizabnogueira/" target="_blank" rel="noopener noreferrer">
+                  LinkedIn
+                </a>
+              </li>
+              <!-- Substitua # pelo seu Instagram -->
+              <li>
+                <a href="#" target="_blank" rel="noopener noreferrer">Instagram</a>
+              </li>
+              <!-- Substitua # pelo seu Behance -->
+              <li>
+                <a href="#" target="_blank" rel="noopener noreferrer">Behance</a>
+              </li>
+              <!-- Substitua pelo seu e-mail real -->
+              <li>
+                <a href="mailto:ana.luiza@exemplo.com">ana.luiza@exemplo.com</a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; Ana Luiza Barilli Nogueira</p>
+      <ul class="footer__social">
+        <li>
+          <a href="https://www.linkedin.com/in/analuizabnogueira/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        </li>
+        <li>
+          <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Behance">Behance</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Fecha o menu mobile ao clicar em um link (CSS :has / checkbox) -->
+  <script>
+    /* Script mínimo: fecha o menu ao navegar e evita envio real do form demo */
+    document.querySelectorAll('.nav__link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        document.getElementById('nav-toggle').checked = false;
+      });
+    });
+    document.querySelector('.contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      alert('Formulário de demonstração. Conecte a um serviço (ex.: Formspree) para enviar de verdade.');
+    });
+  </script>
+
+</body>
+</html>
